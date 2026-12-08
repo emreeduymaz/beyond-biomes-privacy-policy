@@ -1,0 +1,55 @@
+# Privacy Policy — Beyond Biomes
+
+**Effective Date:** December 8, 2026  
+**Developer:** Beyond Biomes  
+**Contact:** [E-POSTA_ADRESIN]
+
+## 1. Overview
+This Privacy Policy explains how **Beyond Biomes** ("the Game", "we", "us") handles information when you play our mobile game on iOS and Android devices.
+
+## 2. Information We Collect
+- **Local Game Progress:** Your gameplay progress, settings, unlocked biomes, and preferences are stored locally on your device. We do not require account registration, login, or personal details (such as your name, address, or phone number) to play.
+- **Diagnostics & Crash Reports:** Operating system providers (Apple App Store / Google Play) may provide anonymized crash logs and performance diagnostics according to your device privacy settings so we can fix bugs and improve stability.
+- **In-App Purchases:** Any optional in-app purchases are processed securely by Apple App Store or Google Play. We do not collect or store your payment card or billing information.
+- **Advertising (If Enabled):** If rewarded video ads are enabled in future updates, third-party ad networks may collect limited device identifiers (such as IDFA/AAID) subject to your platform consent settings (e.g., Apple App Tracking Transparency).
+
+## 3. How We Use Information
+We use available technical diagnostics solely to maintain game stability, balance gameplay, and improve user experience. We do not sell your personal data.
+
+## 4. Children's Privacy
+Beyond Biomes is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal data to us, please contact us so we can delete it immediately.
+
+## 5. Data Retention & Deletion
+All local save data remains on your device and can be permanently removed at any time by clearing the app data or uninstalling the Game.
+
+## 6. Changes to This Policy
+We may update this Privacy Policy as new features (such as cloud saves, analytics, or ad networks) are added. The latest version will always be available at this URL.
+
+## 7. Contact Us
+If you have any questions about this Privacy Policy, please contact us at **[E-POSTA_ADRESIN]**.
+
+---
+
+# Gizlilik Politikası — Beyond Biomes (Türkçe)
+
+**Yürürlük Tarihi:** 8 Aralık 2026  
+**Geliştirici:** Beyond Biomes  
+**İletişim:** [E-POSTA_ADRESIN]
+
+## 1. Genel Bakış
+Bu Gizlilik Politikası, **Beyond Biomes** mobil oyununu iOS ve Android cihazlarda oynarken verilerinizin nasıl işlendiğini açıklar.
+
+## 2. Toplanan Bilgiler
+- **Yerel Oyun Kaydı:** Oyun ilerlemeniz, ayarlarınız ve tercihleriniz yalnızca cihazınızda yerel olarak saklanır. Oyunu oynamak için hesap oluşturmanız, giriş yapmanız veya kişisel bilgilerinizi (ad, telefon, adres vb.) paylaşmanız gerekmez.
+- **Hata ve Performans Kayıtları:** İşletim sistemi sağlayıcıları (Apple App Store / Google Play), cihaz gizlilik ayarlarınıza bağlı olarak hataları düzeltmemiz için anonimleştirilmiş çökme raporları sunabilir.
+- **Uygulama İçi Satın Almalar:** İsteğe bağlı uygulama içi satın almalar doğrudan Apple App Store veya Google Play tarafından güvenli şekilde işlenir; kart veya fatura bilgileriniz tarafımızca toplanmaz ve saklanmaz.
+- **Reklamlar (Etkinleştirildiğinde):** Ödüllü reklam özellikleri aktif edildiğinde, üçüncü taraf reklam ağları platform izin tercihlerinize bağlı olarak sınırlı cihaz tanımlayıcıları kullanabilir.
+
+## 3. Çocukların Gizliliği
+Beyond Biomes 13 yaşın altındaki çocuklara yönelik değildir ve 13 yaş altındaki kullanıcılardan bilerek kişisel veri toplanmaz.
+
+## 4. Veri Silme
+Cihazınızda saklanan tüm oyun verilerini istediğiniz zaman uygulama verilerini temizleyerek veya oyunu cihazınızdan kaldırarak kalıcı olarak silebilirsiniz.
+
+## 5. İletişim
+Gizlilik politikamızla ilgili sorularınız için **[E-POSTA_ADRESIN]** adresinden bize ulaşabilirsiniz.
