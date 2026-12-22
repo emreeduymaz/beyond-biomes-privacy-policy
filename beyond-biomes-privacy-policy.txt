@@ -1,55 +1,74 @@
-# Privacy Policy — Beyond Biomes
+Effective date: December 22, 2026 Developer: Beyond Biomes Support and privacy contact: bovientetay@gmail.com
 
-**Effective Date:** December 8, 2026  
-**Developer:** Beyond Biomes  
-**Contact:** [E-POSTA_ADRESIN]
+1. Overview
+This policy explains how Beyond Biomes ("the Game", "we") handles information when you play on iOS or Android. The Game has no account registration or login, and we do not ask for your name, address, or phone number.
 
-## 1. Overview
-This Privacy Policy explains how **Beyond Biomes** ("the Game", "we", "us") handles information when you play our mobile game on iOS and Android devices.
+2. Information we process
+Game progress: Your progress, settings, and privacy choice are saved on your device. On iOS, the save is also synced through your own iCloud account (iCloud Key-Value Storage). On Android, it may be included in your device's Google backup.
+Analytics: We use Google Firebase Analytics to understand how the Game is played. It may process gameplay events, app and device information, approximate location derived from your IP address, and an app instance identifier.
+Advertising: We use Unity LevelPlay (ironSource) to show optional rewarded ads. It may process device information, IP address, ad interactions, and an advertising identifier (IDFA on iOS, Advertising ID on Android). On iOS, the IDFA is available only if you allow tracking in Apple's permission prompt.
+In-app purchases: Payments are processed by Apple or Google. We receive purchase confirmations, not your card or billing details. We use Unity IAP to connect to the stores.
+Crash and diagnostic reports: Apple or Google may share these with us, depending on your device settings.
+3. How we use information
+We use this information to run the Game, save your progress, deliver purchases, show rewarded ads, fix problems, and improve gameplay. We do not sell your personal data for money. Personalized advertising may count as "sharing" or "selling" under some privacy laws; you can decline it as described below.
 
-## 2. Information We Collect
-- **Local Game Progress:** Your gameplay progress, settings, unlocked biomes, and preferences are stored locally on your device. We do not require account registration, login, or personal details (such as your name, address, or phone number) to play.
-- **Diagnostics & Crash Reports:** Operating system providers (Apple App Store / Google Play) may provide anonymized crash logs and performance diagnostics according to your device privacy settings so we can fix bugs and improve stability.
-- **In-App Purchases:** Any optional in-app purchases are processed securely by Apple App Store or Google Play. We do not collect or store your payment card or billing information.
-- **Advertising (If Enabled):** If rewarded video ads are enabled in future updates, third-party ad networks may collect limited device identifiers (such as IDFA/AAID) subject to your platform consent settings (e.g., Apple App Tracking Transparency).
+4. Your choices
+On first launch: "Accept All" allows analytics and personalized ads. "Essential Only" turns off analytics and requests non-personalized ads. Optional rewarded ads can still appear.
+Tracking on iOS: You can change this at any time in iOS Settings > Privacy & Security > Tracking.
+Advertising ID on Android: You can reset or delete it in your device's privacy settings.
+Your rights: Depending on where you live, you may have the right to access, correct, or delete your data, or to withdraw consent. Contact us at the address above.
+5. Third-party services
+Google Privacy Policy (Firebase Analytics)
+Unity Privacy Policy (LevelPlay, Unity IAP)
+Apple Privacy Policy (App Store, iCloud)
+These providers may process data in other countries under their own policies.
 
-## 3. How We Use Information
-We use available technical diagnostics solely to maintain game stability, balance gameplay, and improve user experience. We do not sell your personal data.
+6. Retention and deletion
+"Start Over" in the Game's settings erases gameplay progress on the device and in the synced iCloud save. Your purchases, privacy choice, and basic preferences are kept. Uninstalling the Game removes the data on your device, but an iCloud or Google backup may remain in your own account. Analytics and advertising data are kept according to the providers' policies and settings.
 
-## 4. Children's Privacy
-Beyond Biomes is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal data to us, please contact us so we can delete it immediately.
+7. Children
+The Game is not directed to children under 13, and we do not knowingly collect personal information from them. If you believe a child has provided personal data, contact us so we can delete it.
 
-## 5. Data Retention & Deletion
-All local save data remains on your device and can be permanently removed at any time by clearing the app data or uninstalling the Game.
+8. Changes
+We may update this policy. The latest version is always available on this page.
 
-## 6. Changes to This Policy
-We may update this Privacy Policy as new features (such as cloud saves, analytics, or ad networks) are added. The latest version will always be available at this URL.
+9. Support
+For help with the Game or questions about privacy, write to [E-POSTA_ADRESIN].
 
-## 7. Contact Us
-If you have any questions about this Privacy Policy, please contact us at **[E-POSTA_ADRESIN]**.
+Gizlilik Politikası — Beyond Biomes
+Yürürlük tarihi: 22 Aralık 2026 Geliştirici: Beyond Biomes Destek ve gizlilik iletişimi: [E-POSTA_ADRESIN]
 
----
+1. Genel bakış
+Bu politika, Beyond Biomes'u ("Oyun") iOS veya Android'de oynarken bilgilerinizin nasıl işlendiğini açıklar. Oyunda hesap açma veya giriş yoktur; adınızı, adresinizi ya da telefon numaranızı istemeyiz.
 
-# Gizlilik Politikası — Beyond Biomes (Türkçe)
+2. İşlenen bilgiler
+Oyun ilerlemesi: İlerlemeniz, ayarlarınız ve gizlilik tercihiniz cihazınızda saklanır. iOS'ta kayıt, kendi iCloud hesabınız üzerinden de eşitlenir (iCloud Key-Value Storage). Android'de cihazınızın Google yedeğine dahil edilebilir.
+Analitik: Oyunun nasıl oynandığını anlamak için Google Firebase Analytics kullanırız. Oyun içi olaylar, uygulama ve cihaz bilgileri, IP adresinden türetilen yaklaşık konum ve uygulama örneği kimliği işlenebilir.
+Reklamlar: İsteğe bağlı ödüllü reklamlar için Unity LevelPlay (ironSource) kullanırız. Cihaz bilgileri, IP adresi, reklam etkileşimleri ve reklam kimliği (iOS'ta IDFA, Android'de Reklam Kimliği) işlenebilir. iOS'ta IDFA yalnızca Apple'ın izin penceresinde takibe izin verirseniz kullanılabilir.
+Uygulama içi satın almalar: Ödemeleri Apple veya Google işler. Bize kart veya fatura bilgileriniz değil, satın alma onayı ulaşır. Mağazalara bağlanmak için Unity IAP kullanırız.
+Çökme ve tanılama raporları: Cihaz ayarlarınıza bağlı olarak Apple veya Google bunları bizimle paylaşabilir.
+3. Bilgileri nasıl kullanırız
+Bu bilgileri Oyunu çalıştırmak, ilerlemenizi kaydetmek, satın almaları teslim etmek, ödüllü reklam göstermek, sorunları gidermek ve oynanışı geliştirmek için kullanırız. Kişisel verilerinizi para karşılığında satmayız. Kişiselleştirilmiş reklamlar bazı gizlilik yasalarında "paylaşım" veya "satış" sayılabilir; bunu aşağıda anlatıldığı gibi reddedebilirsiniz.
 
-**Yürürlük Tarihi:** 8 Aralık 2026  
-**Geliştirici:** Beyond Biomes  
-**İletişim:** [E-POSTA_ADRESIN]
+4. Tercihleriniz
+İlk açılışta: "Tümünü Kabul Et" analitiğe ve kişiselleştirilmiş reklamlara izin verir. "Yalnızca Zorunlu" analitiği kapatır ve kişiselleştirilmemiş reklam ister. İsteğe bağlı ödüllü reklamlar yine gösterilebilir.
+iOS'ta takip: Bu izni iOS Ayarlar > Gizlilik ve Güvenlik > Takip bölümünden istediğiniz zaman değiştirebilirsiniz.
+Android'de Reklam Kimliği: Cihazınızın gizlilik ayarlarından sıfırlayabilir veya silebilirsiniz.
+Haklarınız: Yaşadığınız yere göre verilerinize erişme, düzeltme, silme veya izninizi geri çekme hakkınız olabilir. Yukarıdaki adresten bize yazın.
+5. Üçüncü taraf hizmetler
+Google Gizlilik Politikası (Firebase Analytics)
+Unity Gizlilik Politikası (LevelPlay, Unity IAP)
+Apple Gizlilik Politikası (App Store, iCloud)
+Bu sağlayıcılar verileri kendi politikaları kapsamında başka ülkelerde işleyebilir.
 
-## 1. Genel Bakış
-Bu Gizlilik Politikası, **Beyond Biomes** mobil oyununu iOS ve Android cihazlarda oynarken verilerinizin nasıl işlendiğini açıklar.
+6. Saklama ve silme
+Oyun ayarlarındaki "Sıfırdan Başla", cihazdaki ve eşitlenen iCloud kaydındaki oyun ilerlemesini siler. Satın almalarınız, gizlilik tercihiniz ve temel ayarlarınız korunur. Oyunu kaldırmak cihazdaki verileri siler; ancak kendi hesabınızdaki iCloud veya Google yedeği kalabilir. Analitik ve reklam verileri, sağlayıcıların politika ve ayarlarına göre saklanır.
 
-## 2. Toplanan Bilgiler
-- **Yerel Oyun Kaydı:** Oyun ilerlemeniz, ayarlarınız ve tercihleriniz yalnızca cihazınızda yerel olarak saklanır. Oyunu oynamak için hesap oluşturmanız, giriş yapmanız veya kişisel bilgilerinizi (ad, telefon, adres vb.) paylaşmanız gerekmez.
-- **Hata ve Performans Kayıtları:** İşletim sistemi sağlayıcıları (Apple App Store / Google Play), cihaz gizlilik ayarlarınıza bağlı olarak hataları düzeltmemiz için anonimleştirilmiş çökme raporları sunabilir.
-- **Uygulama İçi Satın Almalar:** İsteğe bağlı uygulama içi satın almalar doğrudan Apple App Store veya Google Play tarafından güvenli şekilde işlenir; kart veya fatura bilgileriniz tarafımızca toplanmaz ve saklanmaz.
-- **Reklamlar (Etkinleştirildiğinde):** Ödüllü reklam özellikleri aktif edildiğinde, üçüncü taraf reklam ağları platform izin tercihlerinize bağlı olarak sınırlı cihaz tanımlayıcıları kullanabilir.
+7. Çocuklar
+Oyun 13 yaşından küçük çocuklara yönelik değildir ve onlardan bilerek kişisel veri toplamayız. Bir çocuğun kişisel veri paylaştığını düşünüyorsanız silebilmemiz için bize yazın.
 
-## 3. Çocukların Gizliliği
-Beyond Biomes 13 yaşın altındaki çocuklara yönelik değildir ve 13 yaş altındaki kullanıcılardan bilerek kişisel veri toplanmaz.
+8. Değişiklikler
+Bu politikayı güncelleyebiliriz. En güncel sürüm her zaman bu sayfada yer alır.
 
-## 4. Veri Silme
-Cihazınızda saklanan tüm oyun verilerini istediğiniz zaman uygulama verilerini temizleyerek veya oyunu cihazınızdan kaldırarak kalıcı olarak silebilirsiniz.
-
-## 5. İletişim
-Gizlilik politikamızla ilgili sorularınız için **[E-POSTA_ADRESIN]** adresinden bize ulaşabilirsiniz.
+9. Destek
+Oyunla ilgili yardım veya gizlilik soruları için [E-POSTA_ADRESIN] adresine yazın.
