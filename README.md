@@ -15,6 +15,7 @@ This policy explains how Beyond Biomes ("the Game", "we") handles information wh
 - **Advertising:** We use Unity LevelPlay (ironSource) to show optional rewarded ads and occasional full-screen ads between Gate Runner runs. It may process device information, IP address, ad interactions, and an advertising identifier (IDFA on iOS, Advertising ID on Android). On iOS, the IDFA is available only if you allow tracking in Apple's permission prompt.
 - **In-app purchases:** Payments are processed by Apple or Google. We receive purchase confirmations, not your card or billing details. We use Unity IAP to connect to the stores.
 - **Crash and diagnostic reports:** If you choose "Accept All", we use Google Firebase Crashlytics to receive crash reports. They may include the error, app and device information, an installation identifier, and your current biome and tier in the Game. Apple or Google may also share crash reports with us, depending on your device settings.
+- **Game settings:** After you answer the privacy screen (with either choice), the Game downloads its current settings, such as balance values and maintenance notices, from Google Firebase Remote Config. For this, Google may process an installation identifier, IP address, app and device information, language, and country. We do not use it for advertising.
 
 ## 3. How we use information
 We use this information to run the Game, save your progress, deliver purchases, show ads, fix problems, and improve gameplay. We do not sell your personal data for money. Personalized advertising may count as "sharing" or "selling" under some privacy laws; you can decline it as described below.
@@ -26,7 +27,7 @@ We use this information to run the Game, save your progress, deliver purchases, 
 - **Your rights:** Depending on where you live, you may have the right to access, correct, or delete your data, or to withdraw consent. Contact us at the address above.
 
 ## 5. Third-party services
-- [Google Privacy Policy](https://policies.google.com/privacy) (Firebase Analytics, Firebase Crashlytics, Play Games Services)
+- [Google Privacy Policy](https://policies.google.com/privacy) (Firebase Analytics, Firebase Crashlytics, Firebase Remote Config, Play Games Services)
 - [Unity Privacy Policy](https://unity.com/legal/privacy-policy) (LevelPlay, Unity IAP)
 - [Apple Privacy Policy](https://www.apple.com/legal/privacy/) (App Store, iCloud)
 
@@ -61,6 +62,7 @@ Bu politika, Beyond Biomes'u ("Oyun") iOS veya Android'de oynarken bilgilerinizi
 - **Reklamlar:** İsteğe bağlı ödüllü reklamlar ve Gate Runner koşuları arasında ara sıra çıkan tam ekran reklamlar için Unity LevelPlay (ironSource) kullanırız. Cihaz bilgileri, IP adresi, reklam etkileşimleri ve reklam kimliği (iOS'ta IDFA, Android'de Reklam Kimliği) işlenebilir. iOS'ta IDFA yalnızca Apple'ın izin penceresinde takibe izin verirseniz kullanılabilir.
 - **Uygulama içi satın almalar:** Ödemeleri Apple veya Google işler. Bize kart veya fatura bilgileriniz değil, satın alma onayı ulaşır. Mağazalara bağlanmak için Unity IAP kullanırız.
 - **Çökme ve tanılama raporları:** "Tümünü Kabul Et" seçerseniz çökme raporlarını almak için Google Firebase Crashlytics kullanırız. Raporlarda hata bilgisi, uygulama ve cihaz bilgileri, kurulum kimliği ve oyunda bulunduğunuz diyar ile kademe yer alabilir. Cihaz ayarlarınıza bağlı olarak Apple veya Google da çökme raporlarını bizimle paylaşabilir.
+- **Oyun ayarları:** Gizlilik ekranını yanıtladıktan sonra (hangi seçeneği seçerseniz seçin) Oyun, denge değerleri ve bakım bildirimleri gibi güncel ayarlarını Google Firebase Remote Config'den indirir. Bunun için Google kurulum kimliği, IP adresi, uygulama ve cihaz bilgileri, dil ve ülke bilgisini işleyebilir. Bunu reklam için kullanmayız.
 
 ## 3. Bilgileri nasıl kullanırız
 Bu bilgileri Oyunu çalıştırmak, ilerlemenizi kaydetmek, satın almaları teslim etmek, reklam göstermek, sorunları gidermek ve oynanışı geliştirmek için kullanırız. Kişisel verilerinizi para karşılığında satmayız. Kişiselleştirilmiş reklamlar bazı gizlilik yasalarında "paylaşım" veya "satış" sayılabilir; bunu aşağıda anlatıldığı gibi reddedebilirsiniz.
@@ -72,7 +74,7 @@ Bu bilgileri Oyunu çalıştırmak, ilerlemenizi kaydetmek, satın almaları tes
 - **Haklarınız:** Yaşadığınız yere göre verilerinize erişme, düzeltme, silme veya izninizi geri çekme hakkınız olabilir. Yukarıdaki adresten bize yazın.
 
 ## 5. Üçüncü taraf hizmetler
-- [Google Gizlilik Politikası](https://policies.google.com/privacy) (Firebase Analytics, Firebase Crashlytics, Play Games Services)
+- [Google Gizlilik Politikası](https://policies.google.com/privacy) (Firebase Analytics, Firebase Crashlytics, Firebase Remote Config, Play Games Services)
 - [Unity Gizlilik Politikası](https://unity.com/legal/privacy-policy) (LevelPlay, Unity IAP)
 - [Apple Gizlilik Politikası](https://www.apple.com/legal/privacy/) (App Store, iCloud)
 
